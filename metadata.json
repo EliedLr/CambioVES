@@ -1,0 +1,6 @@
+{
+  "name": "CambioVES",
+  "description": "Conversor cambiario PWA entre Bolívares (VES) y Dólares (USD) con tasas BCV, Paralelo y Promedio, calculadora integrada y modo sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
